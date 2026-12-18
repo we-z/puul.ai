@@ -10,8 +10,7 @@
         body { min-height: 100vh; padding: 1rem 2rem 2rem; display: flex; justify-content: center; align-items: flex-start; font-family: "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif; font-weight: 300; font-feature-settings: "ss01" on; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
         button, input, select, textarea { font-family: inherit; font-weight: 400; }
         .content { text-align: left; width: 100%; min-width: 0; max-width: 720px; padding-top: 2rem; }
-        h1 { font-size: min(3rem, calc((100vw - 4rem) / 6.5)); margin-bottom: 1.5rem; font-weight: 300; letter-spacing: -0.02em; line-height: 1.08; }
-        .headline-line { display: inline; white-space: nowrap; }
+        h1 { font-size: min(6rem, calc((100vw - 4rem) / 7.2)); margin-bottom: 1.5rem; font-weight: 300; letter-spacing: -0.02em; line-height: 1.08; white-space: nowrap; }
         .hero, .details-column { display: contents; }
         @media (min-width: 721px) {
             body { min-height: 100vh; min-height: 100dvh; padding: 2rem; align-items: flex-start; }
@@ -22,12 +21,7 @@
             .details-column { display: block; min-width: 0; margin-top: var(--details-offset, 0px); }
             .details-column > section:first-child > details { margin-top: 0; }
             .details-column > .sample-request { margin-bottom: 0; }
-            h1 { font-size: clamp(2.5rem, 6vw, 6rem); font-size: min(6rem, 15cqw); }
-            .headline-line { display: block; }
-        }
-        @media (max-width: 720px) {
-            h1 { font-size: min(clamp(4.25rem, 12vw, 6rem), calc((100vw - 4rem) / 6.5)); }
-            .headline-line { display: block; }
+            h1 { font-size: min(5rem, 6vw); font-size: min(6rem, 14cqw); line-height: 1; margin-bottom: 2rem; }
         }
         p { font-size: 1.2rem; margin-bottom: 2rem; line-height: 1.4; }
         .contact { margin-bottom: 2.5rem; padding: 0.25rem 0; font-size: 1.2rem; font-weight: 300; line-height: 1.5; }
@@ -92,7 +86,6 @@
     @media (min-width: 721px) {
 .hero { margin-top: calc(-1 * var(--optical-offset, 0px)); }
 .content { max-width: 1160px; gap: clamp(2rem, 4vw, 3rem); }
-h1 { font-size: min(7rem, 18cqw); line-height: 1; margin-bottom: 2rem; }
 .hero > p { font-size: 1.625rem; line-height: 1.5; }
 .details-column > section > details > summary .group-title { font-size: 2.5rem; line-height: 1; }
 .details-column > section > details { margin-bottom: 3rem; }
@@ -111,7 +104,7 @@ body { min-height: 100svh; }
 body { padding-top: clamp(0.75rem, 4svh, 2rem); padding-bottom: max(1rem, env(safe-area-inset-bottom)); padding-left: max(2rem, env(safe-area-inset-left)); padding-right: max(2rem, env(safe-area-inset-right)); }
 .content { gap: clamp(1.5rem, 4vw, 3rem); }
 .details-column { container-type: inline-size; }
-h1 { font-size: min(7rem, 18cqw, 20svh); margin-bottom: 1rem; }
+h1 { font-size: min(6rem, 14cqw, 20svh); margin-bottom: 1rem; }
 .hero > p { font-size: clamp(1.1rem, 5svh, 1.625rem); line-height: 1.4; }
 .details-column > section > details > summary .group-title { font-size: clamp(1.5rem, 8cqw, 2.5rem); line-height: 1.12; }
 .details-column > section > details { margin-bottom: clamp(0.75rem, 4svh, 1.5rem); }
@@ -165,7 +158,7 @@ h1 { font-size: min(7rem, 18cqw, 20svh); margin-bottom: 1rem; }
 <body>
     <main class="content">
         <div class="hero">
-        <h1 aria-label="AI Data for RSI"><span class="headline-line">AI Data</span> <span class="headline-line">for RSI</span></h1>
+        <h1>AI Data for RSI</h1>
         <p>
             We sell production-grade RTL code (Verilog, SystemVerilog, VHDL) training data to the frontier AI labs.
         </p>
