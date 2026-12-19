@@ -12,6 +12,13 @@
         .content { text-align: left; width: 100%; min-width: 0; max-width: 720px; padding-top: 2rem; }
         h1 { font-size: min(6rem, calc((100vw - 4rem) / 7.2)); margin-bottom: 1.5rem; font-weight: 300; letter-spacing: -0.02em; line-height: 1.08; white-space: nowrap; }
         .hero, .details-column { display: contents; }
+        @media (max-width: 31rem) {
+            h1 { font-size: min(3.75rem, calc((100vw - 4rem) / 5.4)); }
+        }
+        @media (max-width: 31rem) and (max-height: 38rem) {
+            .content { padding-top: 0; }
+            h1 { margin-bottom: 1rem; }
+        }
         @media (min-width: 721px) {
             body { min-height: 100vh; min-height: 100dvh; padding: 2rem; align-items: flex-start; }
             .content { max-width: 1280px; margin-top: var(--layout-offset, 0px); padding-top: 0; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(2rem, 4vw, 4rem); align-items: start; }
